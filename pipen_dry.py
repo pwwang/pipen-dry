@@ -19,7 +19,7 @@ if TYPE_CHECKING:
     from pipen import Proc
 
 
-__version__ = "1.1.2"
+__version__ = "1.1.3"
 
 SCHEDULER_NAME = "dry"
 
