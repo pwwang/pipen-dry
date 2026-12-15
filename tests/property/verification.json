@@ -1,0 +1,29 @@
+{
+ "repo": "pipen-dry",
+ "suite": {
+  "rc": 0,
+  "wall_s": 0.91,
+  "tail": "..                                                                       [100%]\n============================= slowest 5 durations ==============================\n0.36s call     tests/property/test_dry_scheduler.py::test_submit_job_mixed_output_contract_and_idempotency\n0.21s call     tests/property/test_dry_scheduler.py::test_submit_job_dir_outputs_contain_empty_placeholder\n\n(3 durations < 0.005s hidden.  Use -vv to show these durations.)\n2 passed in 0.70s",
+  "stderr": ""
+ },
+ "collect_missing": [],
+ "prefix_results": [
+  {
+   "nodeid": "tests/property/test_dry_scheduler.py::test_submit_job_dir_outputs_contain_empty_placeholder",
+   "pre_fix_commit": "9781e2f95d937907ad8a880aa7c4a7f198be4e12",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.4,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_dry_scheduler.py::test_submit_job_dir_outputs_contain_empty_placeholder\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.97s"
+  },
+  {
+   "nodeid": "tests/property/test_dry_scheduler.py::test_submit_job_mixed_output_contract_and_idempotency",
+   "pre_fix_commit": "9781e2f95d937907ad8a880aa7c4a7f198be4e12",
+   "outcome": "failed_pre_fix",
+   "rc": 1,
+   "wall_s": 1.4,
+   "tail": "=========================== short test summary info ============================\nFAILED tests/property/test_dry_scheduler.py::test_submit_job_mixed_output_contract_and_idempotency\n!!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!!\n1 failed in 0.97s"
+  }
+ ],
+ "errors": []
+}

@@ -24,6 +24,11 @@ dry = "pipen_dry:PipenDry"
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
+[dependency-groups]
+dev = [
+    "hypothesis>=6.141.1",
+]
+
 [tool.black]
 line-length = 79
 target-version = ['py39', 'py310', 'py311', 'py312']
