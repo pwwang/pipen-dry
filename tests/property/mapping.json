@@ -1,0 +1,54 @@
+{
+ "repo": "pipen-dry",
+ "tests": [
+  {
+   "nodeid": "tests/property/test_dry_scheduler.py::test_submit_job_dir_outputs_contain_empty_placeholder",
+   "invariant": "Every DIR output of the dry scheduler is created (including nested parent directories) and contains at least one empty placeholder file so the directory is non-empty.",
+   "primary_fix": "96f9f9179c352681f2084cd5889ec4f350924dcc",
+   "fix_commits": [
+    "96f9f9179c352681f2084cd5889ec4f350924dcc"
+   ],
+   "pre_fix_commit": "9781e2f95d937907ad8a880aa7c4a7f198be4e12",
+   "demonstrated": "confirmed: FAILED at pre-fix 9781e2f95d"
+  },
+  {
+   "nodeid": "tests/property/test_dry_scheduler.py::test_submit_job_mixed_output_contract_and_idempotency",
+   "invariant": "For arbitrary mixes of FILE/DIR/VAR outputs, submitting a dry job writes rc/stdout/stderr markers, creates FILE outputs empty and DIR outputs non-empty with empty placeholder files, leaves VAR paths untouched, and is idempotent on repeated submission.",
+   "primary_fix": "96f9f9179c352681f2084cd5889ec4f350924dcc",
+   "fix_commits": [
+    "96f9f9179c352681f2084cd5889ec4f350924dcc"
+   ],
+   "pre_fix_commit": "9781e2f95d937907ad8a880aa7c4a7f198be4e12",
+   "demonstrated": "confirmed: FAILED at pre-fix 9781e2f95d"
+  }
+ ],
+ "commits": [
+  {
+   "sha": "96f9f9179c352681f2084cd5889ec4f350924dcc",
+   "date": "2025-10-27",
+   "subject": "fix: generate an empty file for output directory to avoid failure",
+   "module": "pipen_dry.py",
+   "kind": "code",
+   "test": "tests/property/test_dry_scheduler.py::test_submit_job_dir_outputs_contain_empty_placeholder",
+   "reason": null
+  },
+  {
+   "sha": "526d07f9ce3a1933f224a0d0a947282c8046c8c2",
+   "date": "2021-10-04",
+   "subject": "\ud83d\udcdd Fix typo in README",
+   "module": "-",
+   "kind": "noncode",
+   "test": null,
+   "reason": "docs only"
+  },
+  {
+   "sha": "669342562a3db1d18c05848cdd428a2c2e2b21a7",
+   "date": "2021-10-04",
+   "subject": "\ud83d\udea8 Fix linting",
+   "module": "pipen_dry.py",
+   "kind": "code",
+   "test": null,
+   "reason": "style/formatting only - blank lines added between classes, no runtime change"
+  }
+ ]
+}
